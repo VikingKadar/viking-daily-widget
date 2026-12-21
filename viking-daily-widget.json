@@ -1,6 +1,6 @@
 {
   "dateLabel": "Måndag 21 dec",
-  "updatedAt": "21 dec 07:45",
+  "updatedAt": "21 dec 08:45",
   "schedule": [
     {
       "time": "Heldag",
@@ -34,28 +34,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Higgsfield Muse Video 2 ute – dialog & multi-shot ~$0.04/s",
-      "url": "https://x.com/i/trending/2133813876462596400"
+      "title": "Seedance 2.6: 4K, upp till 30 s, 50 referensbilder",
+      "url": "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership"
     },
     {
       "tag": "AI",
-      "title": "Kling 4.5 Preview: 45s-klipp med ljud & storyboard-kontroll",
-      "url": "https://x.com/i/trending/2133610550957334796"
+      "title": "Xmax X2.2: live-videoredigering i realtid, ~200 ms",
+      "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html"
     },
     {
-      "tag": "Ads",
-      "title": "Copley tar in $5M för AI-agenter i B2B-annonsering",
-      "url": "https://siliconangle.com/2026/12/16/copley-raises-5m-to-let-b2b-marketers-control-the-performance-of-their-campaign-efforts"
+      "tag": "Repo",
+      "title": "Parallax: open source-studio för bild, video & ljud",
+      "url": "https://github.com/nickvasilescu/parallax"
+    },
+    {
+      "tag": "Biz",
+      "title": "AI-affärer v.51: Databricks $236B, Replit köper Cline",
+      "url": "https://i10x.ai/news/ai-funding-this-week-databricks-perplexity-cloudflare-dec-20-2026"
     },
     {
       "tag": "Geo",
-      "title": "USA hotar Sahel-stater med sanktioner efter ny Iran-pakt",
-      "url": "https://x.com/i/trending/2133658695594545469"
-    },
-    {
-      "tag": "Geo",
-      "title": "Europas ytterhöger möts i Rom – spricker över Ukraina",
-      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together"
+      "title": "Misstänkt mord nära Teheran – Iran öppnar för förhandling",
+      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
     }
   ]
 }
