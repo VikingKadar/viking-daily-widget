@@ -1,11 +1,16 @@
 {
-  "dateLabel": "Fredag 18 dec",
-  "updatedAt": "18 dec 18:55",
+  "dateLabel": "Måndag 21 dec",
+  "updatedAt": "21 dec 07:45",
   "schedule": [
     {
       "time": "Heldag",
       "title": "Morfar & Carin bor här (till 23 dec)",
       "note": "Att bekräfta"
+    },
+    {
+      "time": "Em/kväll",
+      "title": "Jul",
+      "note": "Tid att bekräfta"
     }
   ],
   "tasks": [
