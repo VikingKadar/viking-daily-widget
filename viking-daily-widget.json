@@ -1,6 +1,6 @@
 {
-  "dateLabel": "Måndag 21 dec",
-  "updatedAt": "21 dec 08:45",
+  "dateLabel": "Tisdag 22 dec",
+  "updatedAt": "22 dec 07:50",
   "schedule": [
     {
       "time": "Heldag",
@@ -8,9 +8,14 @@
       "note": "Att bekräfta"
     },
     {
-      "time": "Em/kväll",
-      "title": "Jul",
+      "time": "Heldag",
+      "title": "Jönssonligan",
       "note": "Tid att bekräfta"
+    },
+    {
+      "time": "Heldag",
+      "title": "Fika/lunch med Göran, Valeria & Eddie",
+      "note": "Att bekräfta"
     }
   ],
   "tasks": [
