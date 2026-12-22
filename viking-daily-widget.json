@@ -1,6 +1,6 @@
 {
   "dateLabel": "Tisdag 22 dec",
-  "updatedAt": "22 dec 07:50",
+  "updatedAt": "22 dec 08:50",
   "schedule": [
     {
       "time": "Heldag",
@@ -39,28 +39,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Seedance 2.6: 4K, upp till 30 s, 50 referensbilder",
-      "url": "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership"
-    },
-    {
-      "tag": "AI",
-      "title": "Xmax X2.2: live-videoredigering i realtid, ~200 ms",
-      "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html"
+      "title": "Mischief 2: 14x snabbare AI-video (neuron-tränad)",
+      "url": "https://gamesbeat.com/tbc-launches-mischief-2-to-deliver-14x-faster-ai-video-generation-with-brain-based-algorithms/"
     },
     {
       "tag": "Repo",
-      "title": "Parallax: open source-studio för bild, video & ljud",
-      "url": "https://github.com/nickvasilescu/parallax"
+      "title": "givemotion: gratis MIT-motion graphics-motor för AI-agenter",
+      "url": "https://github.com/givemotion/givemotion"
+    },
+    {
+      "tag": "Repo",
+      "title": "motion-skills: 56 open source-skills för motion graphics",
+      "url": "https://github.com/iart-ai/motion-skills"
     },
     {
       "tag": "Biz",
-      "title": "AI-affärer v.51: Databricks $236B, Replit köper Cline",
-      "url": "https://i10x.ai/news/ai-funding-this-week-databricks-perplexity-cloudflare-dec-20-2026"
+      "title": "Big Techs gratis AI-agenter – kampen om konsumenterna",
+      "url": "https://en.sedaily.com/economy/2026/12/21/big-techs-free-ai-agent-blitz-intensifies-race-for-consumers"
     },
     {
       "tag": "Geo",
-      "title": "Misstänkt mord nära Teheran – Iran öppnar för förhandling",
-      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+      "title": "Ukraina slår Krimbron igen, attacker mot Zaporizjzja",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
     }
   ]
 }
