@@ -1,20 +1,10 @@
 {
-  "dateLabel": "Tisdag 22 dec",
-  "updatedAt": "22 dec 08:50",
+  "dateLabel": "Onsdag 23 dec",
+  "updatedAt": "23 dec 07:40",
   "schedule": [
     {
       "time": "Heldag",
       "title": "Morfar & Carin bor här (till 23 dec)",
-      "note": "Att bekräfta"
-    },
-    {
-      "time": "Heldag",
-      "title": "Jönssonligan",
-      "note": "Tid att bekräfta"
-    },
-    {
-      "time": "Heldag",
-      "title": "Fika/lunch med Göran, Valeria & Eddie",
       "note": "Att bekräfta"
     }
   ],
@@ -34,6 +24,10 @@
     {
       "project": "Skola",
       "title": "Kolla rättade CRO & Analytics-uppgifter"
+    },
+    {
+      "project": "Posterlab",
+      "title": "Kolla inloggningsvarningar (Vercel, TikTok, Metricool)"
     }
   ],
   "news": [
