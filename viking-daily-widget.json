@@ -1,6 +1,6 @@
 {
   "dateLabel": "Onsdag 23 dec",
-  "updatedAt": "23 dec 07:40",
+  "updatedAt": "23 dec 07:41",
   "schedule": [
     {
       "time": "Heldag",
@@ -33,28 +33,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Mischief 2: 14x snabbare AI-video (neuron-tränad)",
-      "url": "https://gamesbeat.com/tbc-launches-mischief-2-to-deliver-14x-faster-ai-video-generation-with-brain-based-algorithms/"
+      "title": "PixVerse V7: 0,1s timingkontroll & 60s AI-video med ljud",
+      "url": "https://www.tennessean.com/press-release/story/275600/pixverse-launches-v7-model-with-0-1-second-timing-control/"
     },
     {
       "tag": "Repo",
-      "title": "givemotion: gratis MIT-motion graphics-motor för AI-agenter",
-      "url": "https://github.com/givemotion/givemotion"
-    },
-    {
-      "tag": "Repo",
-      "title": "motion-skills: 56 open source-skills för motion graphics",
-      "url": "https://github.com/iart-ai/motion-skills"
+      "title": "reverse-api-engineer: gör om valfri sajt till typat API för Codex",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
       "tag": "Biz",
-      "title": "Big Techs gratis AI-agenter – kampen om konsumenterna",
-      "url": "https://en.sedaily.com/economy/2026/12/21/big-techs-free-ai-agent-blitz-intensifies-race-for-consumers"
+      "title": "OpenAI släpper ChatGPT for Marketing (Canva, Figma, HubSpot)",
+      "url": "https://www.mmm-online.com/news/openai-launches-chatgpt-for-marketing/"
     },
     {
       "tag": "Geo",
-      "title": "Ukraina slår Krimbron igen, attacker mot Zaporizjzja",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+      "title": "Iran: Trump avvaktar efter Eisenkot-möte, IRGC lovar svar",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    },
+    {
+      "tag": "Geo",
+      "title": "Ryssland slår mot Kiev & Zaporizjzja före julvapenvilan",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
     }
   ]
 }
