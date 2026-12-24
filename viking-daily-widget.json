@@ -1,6 +1,6 @@
 {
   "dateLabel": "Torsdag 24 dec",
-  "updatedAt": "24 dec 07:45",
+  "updatedAt": "24 dec 08:41",
   "schedule": [
     {
       "time": "Heldag",
@@ -33,28 +33,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "PixVerse V7: 0,1s timingkontroll & 60s AI-video med ljud",
-      "url": "https://www.tennessean.com/press-release/story/275600/pixverse-launches-v7-model-with-0-1-second-timing-control/"
+      "title": "Higgsfield Anime Studio + Claude 5.6 via MCP: 45s 1080p-scener",
+      "url": "https://superobserver.ai/story/higgsfield-launches-anime-studio-1080p-claude-chatgpt-mcp/"
     },
     {
       "tag": "Repo",
-      "title": "reverse-api-engineer: gör om valfri sajt till typat API för Codex",
-      "url": "https://github.com/kalil0321/reverse-api-engineer"
+      "title": "NVIDIA/NOCA (+2,9k★ idag): open-source computer-use-agent & CLI",
+      "url": "https://github.com/NVIDIA/NOCA"
     },
     {
       "tag": "Biz",
-      "title": "OpenAI släpper ChatGPT for Marketing (Canva, Figma, HubSpot)",
-      "url": "https://www.mmm-online.com/news/openai-launches-chatgpt-for-marketing/"
+      "title": "Stagwell & Mobian lanserar AI-agent-annonsering för GEO-synlighet",
+      "url": "https://business-news-today.com/stagwell-launches-ai-agent-advertising-with-mobian-as-brands-compete-for-visibility-in-ai-generated-recommendations/"
     },
     {
       "tag": "Geo",
-      "title": "Iran: Trump avvaktar efter Eisenkot-möte, IRGC lovar svar",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+      "title": "48h julvapenvila har inletts i Ukraina efter dödliga anfall",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     },
     {
       "tag": "Geo",
-      "title": "Ryssland slår mot Kiev & Zaporizjzja före julvapenvilan",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      "title": "Iran: Trump funderar på nya anfall efter Eisenkot-möte",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
     }
   ]
 }
