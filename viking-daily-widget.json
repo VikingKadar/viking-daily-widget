@@ -1,17 +1,21 @@
 {
-  "dateLabel": "Onsdag 23 dec",
-  "updatedAt": "23 dec 07:41",
+  "dateLabel": "Torsdag 24 dec",
+  "updatedAt": "24 dec 07:45",
   "schedule": [
     {
       "time": "Heldag",
-      "title": "Morfar & Carin bor här (till 23 dec)",
-      "note": "Att bekräfta"
+      "title": "Julafton",
+      "note": "Inga bokade tider"
     }
   ],
   "tasks": [
     {
       "project": "Posterlab",
-      "title": "Godkänn PR #1, ramfärg & Dog Dad-stil"
+      "title": "Granska draft PR #5, Growth Pack"
+    },
+    {
+      "project": "Posterlab",
+      "title": "Granska policysidor & SEO/GEO-branch"
     },
     {
       "project": "Artphoto",
@@ -24,10 +28,6 @@
     {
       "project": "Skola",
       "title": "Kolla rättade CRO & Analytics-uppgifter"
-    },
-    {
-      "project": "Posterlab",
-      "title": "Kolla inloggningsvarningar (Vercel, TikTok, Metricool)"
     }
   ],
   "news": [
