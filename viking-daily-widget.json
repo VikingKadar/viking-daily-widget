@@ -1,6 +1,6 @@
 {
   "dateLabel": "Fredag 25 dec",
-  "updatedAt": "25 dec 07:38",
+  "updatedAt": "25 dec 08:40",
   "schedule": [
     {
       "time": "Heldag",
@@ -38,28 +38,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Higgsfield Anime Studio + Claude 5.6 via MCP: 45s 1080p-scener",
-      "url": "https://superobserver.ai/story/higgsfield-launches-anime-studio-1080p-claude-chatgpt-mcp/"
+      "title": "Ny Blender-agent & OpenAI GPT-Ada: AI-video som redigerbar 3D-kod ($0,18)",
+      "url": "https://aiweekly.co/alerts/agent-edits-video-as-blender-code-tops-four-benchmarks-at-018"
     },
     {
       "tag": "Repo",
-      "title": "NVIDIA/NOCA (+2,9k★ idag): open-source computer-use-agent & CLI",
-      "url": "https://github.com/NVIDIA/NOCA"
+      "title": "pingdotgg/t3code (+1k★ idag): styr Codex & Claude Code från mobilen",
+      "url": "https://github.com/pingdotgg/t3code"
     },
     {
       "tag": "Biz",
-      "title": "Stagwell & Mobian lanserar AI-agent-annonsering för GEO-synlighet",
-      "url": "https://business-news-today.com/stagwell-launches-ai-agent-advertising-with-mobian-as-brands-compete-for-visibility-in-ai-generated-recommendations/"
+      "title": "AI-agenter via MCP tar över kampanjer & annonsvideo-benchmarks",
+      "url": "https://www.martech360.com/news/ai-automation/martech360-weekly-roundup-ai-agents-transform-campaign-execution-advertising-and-audience-targeting"
     },
     {
       "tag": "Geo",
-      "title": "48h julvapenvila har inletts i Ukraina efter dödliga anfall",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+      "title": "Hormuz: 14 tankerincidenter på 2 dygn – USA kallar Iran för lögnare",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
     },
     {
       "tag": "Geo",
-      "title": "Iran: Trump funderar på nya anfall efter Eisenkot-möte",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      "title": "John Kiriakou: Riyadhs flygplats träffad av missiler 2 ggr på 48h",
+      "url": "https://substack.com/@johnkiriakou/note/c-360133036"
     }
   ]
 }
