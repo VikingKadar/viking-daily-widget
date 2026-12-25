@@ -1,14 +1,23 @@
 {
-  "dateLabel": "Torsdag 24 dec",
-  "updatedAt": "24 dec 08:41",
+  "dateLabel": "Fredag 25 dec",
+  "updatedAt": "25 dec 07:38",
   "schedule": [
     {
       "time": "Heldag",
-      "title": "Julafton",
-      "note": "Inga bokade tider"
+      "title": "Juldagen",
+      "note": "Helgdag"
+    },
+    {
+      "time": "22:00",
+      "title": "Samm på Berns",
+      "note": "Tid att bekräfta"
     }
   ],
   "tasks": [
+    {
+      "project": "Kalender",
+      "title": "Bekräfta tiden för Samm på Berns"
+    },
     {
       "project": "Posterlab",
       "title": "Granska draft PR #5, Growth Pack"
@@ -24,10 +33,6 @@
     {
       "project": "Berghs",
       "title": "Svara på Explore Sustainability-utvärdering"
-    },
-    {
-      "project": "Skola",
-      "title": "Kolla rättade CRO & Analytics-uppgifter"
     }
   ],
   "news": [
