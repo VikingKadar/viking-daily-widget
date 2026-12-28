@@ -1,23 +1,14 @@
 {
-  "dateLabel": "Fredag 25 dec",
-  "updatedAt": "25 dec 08:40",
+  "dateLabel": "Måndag 28 dec",
+  "updatedAt": "28 dec 07:44",
   "schedule": [
     {
       "time": "Heldag",
-      "title": "Juldagen",
-      "note": "Helgdag"
-    },
-    {
-      "time": "22:00",
-      "title": "Samm på Berns",
-      "note": "Tid att bekräfta"
+      "title": "Inget inbokat",
+      "note": ""
     }
   ],
   "tasks": [
-    {
-      "project": "Kalender",
-      "title": "Bekräfta tiden för Samm på Berns"
-    },
     {
       "project": "Posterlab",
       "title": "Granska draft PR #5, Growth Pack"
