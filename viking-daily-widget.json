@@ -1,6 +1,6 @@
 {
   "dateLabel": "Tisdag 29 dec",
-  "updatedAt": "29 dec 07:47",
+  "updatedAt": "29 dec 08:45",
   "schedule": [
     {
       "time": "Heldag",
@@ -29,28 +29,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Alibaba HappyHorse 1.1: bättre rörelse, konsistens & ljud i AI-video",
-      "url": "https://xix.ai/ainews/alibaba-unveils-happyhorse-11-video-generation-model-with-major-systematic-upgrades.html"
+      "title": "Meta Muse Video 2 på Higgsfield: 4–30 s video med ljud, upp till 30 referenser",
+      "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975416.html"
     },
     {
       "tag": "Repo",
-      "title": "google-gemini/demolab: Gemini-teamets kreativa agent-skills & prompts",
-      "url": "https://github.com/google-gemini/demolab"
+      "title": "stablyai/orca: kör en flotta Claude Code/Codex/Grok-agenter (+18k ⭐/vecka)",
+      "url": "https://github.com/stablyai/orca"
     },
     {
       "tag": "Biz",
-      "title": "Axios: AI slutar vänta på prompts – proaktiva agenter är nästa våg",
-      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts"
+      "title": "AI-companion-appen Tipsy Chat värderas till $1 mdr – betalt per story/karaktär",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value"
     },
     {
       "tag": "Geo",
-      "title": "Minst 13 döda i ryska attacker dagar efter julvapenvilan",
-      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+      "title": "USA flygbombar militära mål i Havanna – ingen kubansk vedergällning",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
     },
     {
       "tag": "Geo",
-      "title": "Iran: kärnprogrammet fortsätter \"starkare än förut\"",
-      "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/"
+      "title": "Iran: Trump hävdar \"total kontroll\" över Hormuz, Teheran ökar försvarsbudget",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
     }
   ]
 }
