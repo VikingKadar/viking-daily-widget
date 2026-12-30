@@ -1,6 +1,6 @@
 {
-  "dateLabel": "Tisdag 29 dec",
-  "updatedAt": "29 dec 08:45",
+  "dateLabel": "Onsdag 30 dec",
+  "updatedAt": "30 dec 07:45",
   "schedule": [
     {
       "time": "Heldag",
@@ -9,6 +9,10 @@
     }
   ],
   "tasks": [
+    {
+      "project": "Brittfurn",
+      "title": "Svara på Zapier-förfrågan"
+    },
     {
       "project": "Posterlab",
       "title": "Granska draft PR #5, Growth Pack"
