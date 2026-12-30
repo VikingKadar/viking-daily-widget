@@ -1,6 +1,6 @@
 {
   "dateLabel": "Onsdag 30 dec",
-  "updatedAt": "30 dec 07:45",
+  "updatedAt": "30 dec 08:55",
   "schedule": [
     {
       "time": "Heldag",
@@ -33,28 +33,28 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Meta Muse Video 2 på Higgsfield: 4–30 s video med ljud, upp till 30 referenser",
-      "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975416.html"
+      "title": "MAGI-2 öppna vikter: 482B video+ljud-modell, upp till 30 s (ej kommersiellt)",
+      "url": "https://emergent.sh/news/sand-ai-open-sources-magi-2-video-model"
     },
     {
       "tag": "Repo",
-      "title": "stablyai/orca: kör en flotta Claude Code/Codex/Grok-agenter (+18k ⭐/vecka)",
-      "url": "https://github.com/stablyai/orca"
-    },
-    {
-      "tag": "Biz",
-      "title": "AI-companion-appen Tipsy Chat värderas till $1 mdr – betalt per story/karaktär",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value"
+      "title": "raea: AI gör video, motion graphics & 3D i TypeScript (macOS)",
+      "url": "https://github.com/shinyobjectz/raea"
     },
     {
       "tag": "Geo",
-      "title": "USA flygbombar militära mål i Havanna – ingen kubansk vedergällning",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      "title": "Ryssland slår mot Kyiv timmar före nyårsvapenvilan, 700+700 fångar byts",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
     },
     {
       "tag": "Geo",
-      "title": "Iran: Trump hävdar \"total kontroll\" över Hormuz, Teheran ökar försvarsbudget",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+      "title": "Hemlig Rand-rapport: USA:s flygvapen var oförberett på Irankriget",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/secret-report-air-force-iran-war/"
+    },
+    {
+      "tag": "Geo",
+      "title": "Iran varnar Sydkorea för utökad marinmission vid Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
     }
   ]
 }
