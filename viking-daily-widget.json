@@ -1,6 +1,6 @@
 {
-  "dateLabel": "Onsdag 30 dec",
-  "updatedAt": "30 dec 08:55",
+  "dateLabel": "Torsdag 31 dec",
+  "updatedAt": "31 dec 07:39",
   "schedule": [
     {
       "time": "Heldag",
@@ -15,11 +15,11 @@
     },
     {
       "project": "Posterlab",
-      "title": "Granska draft PR #5, Growth Pack"
+      "title": "Granska draft PR #6 och #7"
     },
     {
       "project": "Posterlab",
-      "title": "Granska policysidor & SEO/GEO-branch"
+      "title": "Granska PR #5 och policysidor"
     },
     {
       "project": "Artphoto",
