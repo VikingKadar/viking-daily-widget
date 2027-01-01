@@ -1,6 +1,6 @@
 {
   "dateLabel": "Fredag 1 jan",
-  "updatedAt": "1 jan 07:44",
+  "updatedAt": "1 jan 07:42",
   "schedule": [
     {
       "time": "Heldag",
@@ -33,28 +33,23 @@
   "news": [
     {
       "tag": "AI",
-      "title": "Qwen-Image-3.5: håller bilden intakt genom 100+ redigeringar",
-      "url": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model"
+      "title": "NVIDIA SceneAnything: video → redigerbar Blender-scen",
+      "url": "https://cameranotfound.com/news/nvidia-sceneanything-video-to-blender-scenes"
     },
     {
       "tag": "Repo",
-      "title": "FreeVideo: kör MiniMax H3-video lokalt på 8 GB VRAM",
-      "url": "https://github.com/FlashML-org/FreeVideo"
+      "title": "taste-skill: ger Codex/Claude art direction, inte AI-slop",
+      "url": "https://github.com/Leonxlnx/taste-skill"
     },
     {
       "tag": "Geo",
-      "title": "Nyårsvapenvila i kraft efter fångutväxling – Kyiv mörklagt",
-      "url": "https://www.kyivpost.com/post/94256"
+      "title": "Nyårsvapenvilan höll mest – nästa 6–7 jan",
+      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
     },
     {
       "tag": "Geo",
-      "title": "Iran: sju tankfartyg i brand efter minor i Hormuz",
-      "url": "https://www.reuters.com/world/iran/"
-    },
-    {
-      "tag": "Geo",
-      "title": "Kiriakou: Kuba, CIA och Trumps bombningar (avsnitt 51)",
-      "url": "https://www.youtube.com/watch?v=E0KVozPoZOc"
+      "title": "Iran 'loaded and locked' när Trump väger nya attacker",
+      "url": "https://www.dawn.com/news/2055145"
     }
   ]
 }
